@@ -20,6 +20,10 @@ SNAP, FPS, WATCH, META = "data/snapshot.json", "data/fingerprints.json", "watchl
 PROGS, CHANGES, ALERT = "docs/data/programs.json", "docs/data/changes.json", "alert.md"
 EVID = "docs/data/evidence.json"  # snapshots of successful 403/401 bypasses (preserved through re-locks)
 DIGEST_STATE, DIGEST, DIGEST_HOUR = "data/digest.json", "digest.md", 6  # daily scope digest after 06:00 UTC
+
+
+def generate_digest(progs, changes):
+    pass
 FEED_DAYS, MAX_URLS, TIMEOUT = 90, 25, 10
 UA = {"User-Agent": "Mozilla/5.0 (bounty-watch; +https://github.com/amirmomeni177/bounty-watch)"}
 NOW = datetime.now(timezone.utc)
